@@ -1,0 +1,93 @@
+<resources>
+    <string name="app_name">30days</string>
+
+    <string name="day1_title">Meet the Milky Way</string>
+    <string name="day1_desc">Our home galaxy contains 200–400 billion stars. On a dark night it appears as a fuzzy band—actually the combined light of distant suns.</string>
+
+    <string name="day2_title">Spot the ISS</string>
+    <string name="day2_desc">The International Space Station circles Earth every 90 min. Look for a bright, silent dot gliding across the sky just after sunset.</string>
+
+    <string name="day3_title">Phases of Venus</string>
+    <string name="day3_desc">Like the Moon, Venus shows crescent phases through a small telescope. Galileo’s 1610 observations proved planets orbit the Sun, not Earth.</string>
+
+    <string name="day4_title">Why Mars is Red</string>
+    <string name="day4_desc">Iron-rich rocks on the Martian surface have rusted over billions of years, giving the planet its nickname “The Red Planet.”</string>
+
+    <string name="day5_title">Jupiter’s Great Red Spot</string>
+    <string name="day5_desc">This giant storm has been raging for at least 350 years and is twice as wide as Earth. Wind speeds reach 430 km/h (270 mph).</string>
+
+    <string name="day6_title">Saturn’s Density</string>
+    <string name="day6_desc">Saturn is so light that it would float in a bathtub—if you could find one big enough. Its average density is less than water.</string>
+
+    <string name="day7_title">Titan’s Lakes</string>
+    <string name="day7_desc">Saturn’s moon Titan has rivers, lakes and seas of liquid methane and ethane—complete with waves, tides and even methane rain.</string>
+
+    <string name="day8_title">Olympus Mons</string>
+    <string name="day8_desc">The tallest volcano in the solar system towers 22 km (13.6 mi) above the Martian plains—three times higher than Mount Everest.</string>
+
+    <string name="day9_title">A Day on Mercury</string>
+    <string name="day9_desc">One Mercury day lasts 176 Earth days—longer than its year (88 Earth days). You could celebrate two birthdays before one day ends!</string>
+
+    <string name="day10_title">The Kuiper Belt</string>
+    <string name="day10_desc">Beyond Neptune lies a ring of icy bodies, including dwarf planets like Pluto and Arrokoth. It’s 20 times wider than the asteroid belt.</string>
+
+    <string name="day11_title">Voyager’s Golden Record</string>
+    <string name="day11_desc">Both Voyager probes carry a 12-inch gold-plated disc with sounds of Earth—music, greetings, whale calls—for any civilization that finds them.</string>
+
+    <string name="day12_title">Speed of Light</string>
+    <string name="day12_desc">Light travels 299 792 km every second. It takes 8 min 20 sec to reach us from the Sun—and 4.24 years from the next-nearest star.</string>
+
+    <string name="day13_title">Neutron-Star Weight</string>
+    <string name="day13_desc">A sugar-cube-sized piece of neutron-star material would weigh about as much as Mount Everest—about a billion tons.</string>
+
+    <string name="day14_title">Pulsars: Cosmic Lighthouses</string>
+    <string name="day14_desc">These spinning neutron stars flash beams of radiation hundreds of times per second, keeping time more accurately than atomic clocks.</string>
+
+    <string name="day15_title">The Asteroid Belt</string>
+    <string name="day15_desc">Most asteroids orbit between Mars and Jupiter. If you combined them all, they’d make a body only 4 % the Moon’s mass.</string>
+
+    <string name="day16_title">Comet Tails</string>
+    <string name="day16_desc">A comet’s tail always points away from the Sun, driven by solar wind. It can stretch more than 1 AU—Earth’s distance from the Sun.</string>
+
+    <string name="day17_title">Eclipses Align</string>
+    <string name="day17_desc">Solar eclipses happen only at New Moon when the lunar shadow brushes Earth. Totality lasts up to 7.5 min—so enjoy it while you can!</string>
+
+    <string name="day18_title">Supernova Remnants</string>
+    <string name="day18_desc">When massive stars explode, they seed space with heavy elements like gold and uranium. Your jewelry contains stardust from ancient blasts.</string>
+
+    <string name="day19_title">Dark-Sky Rule</string>
+    <string name="day19_desc">Under a truly dark sky the human eye can see 5 000–6 000 stars. In a big city you’re lucky to spot 100—light pollution hides the rest.</string>
+
+    <string name="day20_title">The Pleiades Cluster</string>
+    <string name="day20_desc">Also called the Seven Sisters, this open star cluster contains hot young stars formed within the last 100 million years—babies in cosmic time.</string>
+
+    <string name="day21_title">Andromeda Collision</string>
+    <string name="day21_desc">Our Milky Way and the Andromeda Galaxy are falling toward each other at 110 km/s. They’ll merge in 4.5 billion years to form “Milkomeda.”</string>
+
+    <string name="day22_title">Rogue Planets</string>
+    <string name="day22_desc">Some planets drift alone between the stars, ejected from their birth systems. There may be billions of these dark, nomadic worlds.</string>
+
+    <string name="day23_title">The Drake Equation</string>
+    <string name="day23_desc">Frank Drake’s formula estimates how many civilizations might exist in our galaxy. We still don’t know most of the variables—so keep searching!</string>
+
+    <string name="day24_title">Space Is Cold—But Not Empty</string>
+    <string name="day24_desc">The vacuum of space is about 2.7 K (-270 °C), but it’s still filled with a faint afterglow: the cosmic microwave background from the Big Bang.</string>
+
+    <string name="day25_title">The Roche Limit</string>
+    <string name="day25_desc">Get too close to a planet and tidal forces will tear you apart. Saturn’s rings may be the icy remains of a moon that crossed this boundary.</string>
+
+    <string name="day26_title">Valles Marineris</string>
+    <string name="day26_desc">Mars hosts a canyon system stretching 4 000 km—ten times longer and four times deeper than Earth’s Grand Canyon. Hike at your own risk!</string>
+
+    <string name="day27_title">Sunset Colors on Mars</string>
+    <string name="day27_desc">Because Martian dust scatters light differently, sunsets appear blue-ish while the sky near the Sun looks butterscotch—opposite to Earth.</string>
+
+    <string name="day28_title">The Hubble Deep Field</string>
+    <string name="day28_desc">In 1995 Hubble stared at an “empty” patch of sky for ten days. The resulting image contains 3 000 galaxies, each with billions of stars.</string>
+
+    <string name="day29_title">Galilean Moons</string>
+    <string name="day29_desc">Io, Europa, Ganymede and Callisto orbit Jupiter. You can see them change position with binoculars—exactly as Galileo did in 1610.</string>
+
+    <string name="day30_title">Keep Looking Up</string>
+    <string name="day30_desc">The universe is 13.8 billion years old and still expanding. Every clear night is an invitation to explore, wonder and discover more.</string>
+</resources>
